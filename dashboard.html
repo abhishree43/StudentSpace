@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Welcome to StudentSpace Dashboard</h2>
+        <div class="options">
+            <button onclick="openToDo()">Create/Edit To-Do List</button>
+            <button onclick="openProgressTracker()">Progress Tracker</button>
+            <button onclick="openCourseTracker()">Course Tracker</button>
+            <button onclick="importExcel()">Import Excel for Analysis</button>
+        </div>
+        <div id="output"></div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
